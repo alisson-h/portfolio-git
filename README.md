@@ -14,4 +14,5 @@ Segunda alteracao valida
 
 ## Contato
 - GitHub: [alisson-h](https://github.com/alisson-h)
+- LinkedIn: . . .
 - Fico feliz em trocar ideia sobre projetos e estudos!
