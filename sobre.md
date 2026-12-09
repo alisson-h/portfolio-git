@@ -1,2 +1,2 @@
 # Sobre mim
-Estudante de Engenharia de Computacao.
+Estudante de Engenharia de Computação.
